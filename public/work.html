@@ -124,7 +124,7 @@ a{color:#356544}a:hover{color:#1C1C1E}
 .bookcase{position:relative;width:100%;container-type:inline-size;aspect-ratio:1712/2576;background:#1E130B url(/_v/4d8dda3ae93fdc3821520d03674ab356-1712.webp) center/100% 100% no-repeat;overflow:hidden}
 .bookcase-head{position:absolute;left:0;right:0;top:0;height:6.755%;display:flex;align-items:center;justify-content:center;background:linear-gradient(rgba(20,12,6,0.6),rgba(20,12,6,0.4))}
 .bookcase-head h1{margin:0;color:#FFFFFF!important;text-shadow:0 2px 16px rgba(0,0,0,0.6),0 1px 2px rgba(0,0,0,0.5)}
-.shelf-plate{position:absolute;width:12.6%;height:auto;z-index:5;pointer-events:none;filter:drop-shadow(2.8px 3.5px 0.3px rgba(20,12,6,0.45))}.bookcase .inlay:not(.inlay-m) .inlay-label{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;margin:0}
+.shelf-plate{position:absolute;width:11.34%;height:auto;z-index:5;pointer-events:none;filter:drop-shadow(2.8px 3.5px 0.3px rgba(20,12,6,0.45))}.bookcase .inlay:not(.inlay-m) .inlay-label{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;margin:0}
 .inlay{position:absolute;left:15.312%;width:71%;box-sizing:border-box;border-radius:3px;overflow:hidden;background:#E2E2E2;box-shadow:0 0 0 1px rgba(0,0,0,0.35),inset 0 0 0 1px rgba(255,255,255,0.35);display:flex;flex-direction:column;padding:calc(var(--d) + 3px) calc(var(--d) + 10px) calc(var(--d) + 2px);font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text','Inter','Helvetica Neue',sans-serif;--d:clamp(12px,1.5vw,22px)}
 .cw{position:absolute;pointer-events:none;z-index:1}
 .cw-t{left:0;right:0;top:0;height:var(--d);background:#BDBDBD;clip-path:polygon(0 0,100% 0,calc(100% - var(--d)) 100%,var(--d) 100%)}
@@ -199,7 +199,7 @@ footer{position:relative;z-index:3}
 .foot-credits .credit-btn{color:rgba(255,252,244,0.8)!important;padding:0}
 .foot-credits .credit-btn:hover{color:#FFFCF4!important}
 .foot-credits .credit-list{background:rgba(255,252,244,0.1)!important;color:#FFFCF4!important}
-.mplate{display:block;position:relative;z-index:6;width:27%;max-width:153px;height:auto;margin:-26px 0 6px -36px;pointer-events:none;filter:drop-shadow(2.1px 2.1px 0.2px rgba(20,12,6,0.45))}.mplate-r{margin-left:auto;margin-right:-36px}.inlay.inlay-m{overflow:visible}.inlay-m .inlay-label{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;margin:0}
+.mplate{display:block;position:relative;z-index:6;width:24.3%;max-width:138px;height:auto;margin:-26px 0 6px -36px;pointer-events:none;filter:drop-shadow(2.1px 2.1px 0.2px rgba(20,12,6,0.45))}.mplate-r{margin-left:auto;margin-right:-36px}.inlay.inlay-m{overflow:visible}.inlay-m .inlay-label{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;margin:0}
 
 .mside-l{background:#24170E url(/_v/1e40b1ae55d41425feb1072dc073b42d-50.webp) top/100% auto repeat-y}
 .mside-r{background:#24170E url(/_v/7c751e7c20502d1a5b6643546afb4042-49.webp) top/100% auto repeat-y}
@@ -383,14 +383,22 @@ footer{position:relative;z-index:3}
 .inlay .proj:hover,.inlay .proj:focus-visible{transform:none!important}
 .inlay .proj:hover .proj-art,.inlay .proj:focus-visible .proj-art,.inlay .proj:active .proj-art{transform:translateY(-4px) rotate(-1.5deg)}
 .bc-dim{position:absolute;inset:0;z-index:1;pointer-events:none;background:rgba(14,7,2,0.42);opacity:0;transition:opacity .9s ease}
+.bookcase[data-dim] .bc-dim{opacity:1}
 .bc-spot{position:absolute;z-index:1;pointer-events:none;border-radius:50%;background:radial-gradient(closest-side,rgba(255,208,140,0.22),rgba(255,182,104,0.08) 55%,rgba(255,170,90,0));mix-blend-mode:screen;opacity:0;transition:opacity .8s ease}
 .bc-spot[data-lit]{opacity:1}
 .bookcase .inlay{z-index:2;transition:filter .8s ease}
+.bookcase[data-dim] .inlay:not([data-lit]){filter:brightness(0.78) saturate(0.9)}
 .inlay::after{content:'';position:absolute;inset:0;z-index:3;pointer-events:none;background:radial-gradient(120% 95% at 50% -12%,rgba(255,198,122,0.34),rgba(255,172,92,0.12) 55%,rgba(255,160,80,0) 82%);mix-blend-mode:screen;opacity:0;transition:opacity .8s ease}
 .inlay[data-lit]::after{opacity:0.9}
 .shelf-plate,.mplate,.ba-poster img,.cab{transition:filter .8s ease}
+.bookcase[data-dim] .shelf-plate:not([data-lit]){filter:drop-shadow(2.8px 3.5px 0.3px rgba(20,12,6,0.45)) brightness(0.72)}
+.bookcase[data-dim] .cab{filter:brightness(0.7)}
+.bookcase[data-dim] .ba-poster:not([data-lit]) img{filter:brightness(0.72)}
 .ba-poster[data-lit] img{filter:brightness(1.08) drop-shadow(0 0 13.6px rgba(255,200,120,0.38))}
 .mstack .mband,.mstack .mside-l,.mstack .mside-r,.mstack .inlay-m{transition:filter .8s ease}
+.mstack[data-dim] .mband,.mstack[data-dim] .mside-l,.mstack[data-dim] .mside-r{filter:brightness(0.72)}
+.mstack[data-dim] .inlay-m:not([data-lit]){filter:brightness(0.62) saturate(0.85)}
+.mstack[data-dim] .inlay-m:not([data-lit]) .mplate{filter:drop-shadow(2.1px 2.1px 0.2px rgba(20,12,6,0.45)) brightness(0.75)}
 @media (prefers-reduced-motion: reduce){.bc-dim,.bc-spot,.inlay::after,.bookcase .inlay,.shelf-plate,.mplate,.ba-poster img,.cab{transition:none}}
 @media (prefers-reduced-motion: reduce){.inlay .proj-art{transition:none}}
 .inlay .proj-text{align-items:center!important;text-align:center!important}
@@ -1019,7 +1027,7 @@ img[src*="e006c01d33bcb6acfab3fd6728a85af5"]{scale:0.9}
 </div>
 </template>
 <script src="/preact.js"></script>
-<script src="/runtime.js?v=1535c809"></script>
-<script src="/app.js?v=1535c809"></script>
+<script src="/runtime.js?v=6b491cf1"></script>
+<script src="/app.js?v=6b491cf1"></script>
 </body>
 </html>
