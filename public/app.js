@@ -233,7 +233,7 @@ const lbGo = (d) => () => this.setState({ lb: { g: lbS.g, i: (lbS.i + d + lbN) %
 const lbClose = () => this.setState({ lb: null });
 const COVERS = ['/_blob/dd45acbab57c0cc6dfaf140f8ebda357', '/_blob/ac98fceaa83380634db436e74926b85c', '/_blob/ace8ef7898cc7d8765531f0f63c5b25b', '/_blob/3365c182cfdf94139e09688ded066606', '/_blob/75914edc4637b3f3f3373fc1208c378b', '/_blob/6b113e4311d48a51a5c1e96232728ca9', '/_blob/69320af6977ee154c1073aca933aa517', '/_blob/25a4f130fe233ee963f8492581a27dad', '/_blob/66943bbf5be35d9cddf2647f7da6526e', '/_blob/8e0c8ef460733fbc1464a76d1f2b8816', '/_blob/0da87adc8acddf025b99f4a453c60577', '/_blob/17bc3b4a42dd27a937a85f2dded7b291', '/_blob/1b27b7c6b02da9e7656d471006099118'];
 let num = 0;
-const FRAMES = { samp: 's1', mar: 'n2', lg: 's2', rhr: 'n1', pon: 's3', d3: 'n3', hc: 's4', utd: 's1', ch: 'n2', aaa: 's2', sa: 'n3', vsa: 'n1' };
+const FRAMES = { samp: 's1', mar: 'n1', lg: 's2', rhr: 'n1', pon: 's3', d3: 'n3', hc: 's4', utd: 's1', ch: 's3', aaa: 's2', sa: 'n3', vsa: 'n1' };
 const shelves = cats.map((c, r) => ({
 name: c.name,
 idx: String(r + 1).padStart(2, '0'),

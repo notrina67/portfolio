@@ -377,26 +377,16 @@ footer{position:relative;z-index:3}
 .inlay .proj-title{color:#1C1C1E!important;text-shadow:none!important;font-size:clamp(11px,1.05vw,15px)!important;line-height:1.1!important}
 .inlay .proj-kind{color:#6E6E73!important;text-shadow:none!important;font-size:clamp(10px,0.85vw,12px)!important;line-height:1.1!important}
 .inlay .proj:hover,.inlay .proj:focus-visible{transform:none!important}
-.inlay .proj:hover .proj-art,.inlay .proj:focus-visible .proj-art{transform:translateY(-4px) rotate(-1.5deg)}
+.inlay .proj:hover .proj-art,.inlay .proj:focus-visible .proj-art,.inlay .proj:active .proj-art{transform:translateY(-4px) rotate(-1.5deg)}
 .bc-dim{position:absolute;inset:0;z-index:1;pointer-events:none;background:rgba(14,7,2,0.42);opacity:0;transition:opacity .9s ease}
-.bookcase[data-dim] .bc-dim{opacity:1}
 .bc-spot{position:absolute;z-index:1;pointer-events:none;border-radius:50%;background:radial-gradient(closest-side,rgba(255,208,140,0.22),rgba(255,182,104,0.08) 55%,rgba(255,170,90,0));mix-blend-mode:screen;opacity:0;transition:opacity .8s ease}
 .bc-spot[data-lit]{opacity:1}
 .bookcase .inlay{z-index:2;transition:filter .8s ease}
-.bookcase[data-dim] .inlay:not([data-lit]){filter:brightness(0.78) saturate(0.9)}
 .inlay::after{content:'';position:absolute;inset:0;z-index:3;pointer-events:none;background:radial-gradient(120% 95% at 50% -12%,rgba(255,198,122,0.34),rgba(255,172,92,0.12) 55%,rgba(255,160,80,0) 82%);mix-blend-mode:screen;opacity:0;transition:opacity .8s ease}
 .inlay[data-lit]::after{opacity:0.9}
 .shelf-plate,.mplate,.ba-poster img,.cab{transition:filter .8s ease}
-.bookcase[data-dim] .shelf-plate:not([data-lit]){filter:drop-shadow(2.8px 3.5px 0.3px rgba(20,12,6,0.45)) brightness(0.72)}
-.shelf-plate[data-lit]{filter:drop-shadow(2.8px 3.5px 0.3px rgba(20,12,6,0.45)) drop-shadow(0 0 6px rgba(255,200,120,0.16)) brightness(1.03)}
-.bookcase[data-dim] .cab{filter:brightness(0.7)}
-.bookcase[data-dim] .ba-poster:not([data-lit]) img{filter:brightness(0.72)}
 .ba-poster[data-lit] img{filter:brightness(1.08) drop-shadow(0 0 13.6px rgba(255,200,120,0.38))}
 .mstack .mband,.mstack .mside-l,.mstack .mside-r,.mstack .inlay-m{transition:filter .8s ease}
-.mstack[data-dim] .mband,.mstack[data-dim] .mside-l,.mstack[data-dim] .mside-r{filter:brightness(0.72)}
-.mstack[data-dim] .inlay-m:not([data-lit]){filter:brightness(0.62) saturate(0.85)}
-.mstack[data-dim] .inlay-m:not([data-lit]) .mplate{filter:drop-shadow(2.1px 2.1px 0.2px rgba(20,12,6,0.45)) brightness(0.75)}
-.inlay-m[data-lit] .mplate{filter:drop-shadow(2.1px 2.1px 0.2px rgba(20,12,6,0.45)) drop-shadow(0 0 5px rgba(255,200,120,0.16)) brightness(1.03)}
 @media (prefers-reduced-motion: reduce){.bc-dim,.bc-spot,.inlay::after,.bookcase .inlay,.shelf-plate,.mplate,.ba-poster img,.cab{transition:none}}
 @media (prefers-reduced-motion: reduce){.inlay .proj-art{transition:none}}
 .inlay .proj-text{align-items:center!important;text-align:center!important}
@@ -407,14 +397,11 @@ footer{position:relative;z-index:3}
 img[src*="e006c01d33bcb6acfab3fd6728a85af5"]{scale:0.9}
 .inlay .proj-art{transition:transform .2s ease,filter .45s ease}
 .inlay-m{transition:filter .6s ease}
-@media (hover:hover) and (min-width:701px){.inlay:not(.inlay-m) .proj-art{filter:grayscale(0.55) brightness(0.8)}.inlay:not(.inlay-m) .proj:hover .proj-art,.inlay:not(.inlay-m) .proj:focus-visible .proj-art{filter:none}}
-.inlay-m:not([data-lit]) .proj-art{filter:grayscale(0.55) brightness(0.8)}
 .pj-side{display:none}
 @media (min-width:1100px) and (hover:hover){.pj-side{position:fixed;top:50%;z-index:30;width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.88);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#1C1C1E;border:1px solid rgba(28,28,30,0.08);box-shadow:0 2px 12px rgba(28,28,30,0.12);text-decoration:none;transform:translateY(-50%);transition:transform .2s ease,background .2s ease,box-shadow .2s ease}.pj-side-l{left:28px}.pj-side-r{right:28px}.pj-side-l svg{margin-right:3px}.pj-side-r svg{margin-left:3px}.pj-side:hover{background:#FFFFFF;box-shadow:0 4px 16px rgba(28,28,30,0.18);transform:translateY(-50%) scale(1.06)}.pj-side:focus-visible{outline:2px solid #1C1C1E;outline-offset:3px}}
 .brand-txt{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:min(560px,calc(100vw - 150px))}
 @media (max-width:700px){.brand-txt{font-size:19px!important}}
-@media (hover:hover) and (min-width:701px){.ba-poster.ba-d img{filter:grayscale(0.55) brightness(0.8)!important}.ba-poster.ba-d:hover img,.ba-poster.ba-d:focus-visible img{filter:brightness(1.05) drop-shadow(0 0 13.6px rgba(255,200,120,0.38))!important}}
-.ba-poster.ba-m:not([data-lit]) img{filter:grayscale(0.55) brightness(0.8)}
+@media (hover:hover) and (min-width:701px){.ba-poster.ba-d:hover img,.ba-poster.ba-d:focus-visible img{filter:brightness(1.05) drop-shadow(0 0 13.6px rgba(255,200,120,0.38))!important}}
 @media (max-width:700px){.inlay.inlay-m .inlay-row{align-items:flex-start;gap:12px}.inlay.inlay-m .proj{flex:0 0 calc(50% - 6px);height:auto;aspect-ratio:1/1}.inlay.inlay-m .proj-title{font-size:13px}.inlay.inlay-m .proj-kind{font-size:11px}.pj-video{border-radius:12px}}
 .socials{display:flex;gap:10px;align-items:center}
 .soc-btn{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;text-decoration:none;transition:transform .15s ease,opacity .15s ease}
@@ -1028,7 +1015,7 @@ img[src*="e006c01d33bcb6acfab3fd6728a85af5"]{scale:0.9}
 </div>
 </template>
 <script src="/preact.js"></script>
-<script src="/runtime.js?v=494f3a1b"></script>
-<script src="/app.js?v=494f3a1b"></script>
+<script src="/runtime.js?v=1535c809"></script>
+<script src="/app.js?v=1535c809"></script>
 </body>
 </html>
