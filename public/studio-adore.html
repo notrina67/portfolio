@@ -327,6 +327,8 @@ footer{position:relative;z-index:3}
 .cs-vid-phone{width:min(100%,270px)}
 .cs-img{display:flex;flex-direction:column;padding:0;border:0;background:#F2F2F7;border-radius:14px;overflow:hidden;cursor:zoom-in;text-align:left;font:inherit;color:inherit}
 .cs-img img{display:block;width:100%;height:auto;background:#fff}
+.cs-sec{display:flex;flex-direction:column;gap:14px;margin-bottom:22px}
+.cs-vid-wide{width:100%}
 .cs-img:hover img{filter:brightness(1.03)}
 @media (max-width:700px){
 .cs-tabs{display:flex;align-items:center;gap:6px;position:sticky;top:0;z-index:5;padding:10px 0;background:rgba(255,255,255,0.92);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
@@ -932,6 +934,7 @@ img[src*="e006c01d33bcb6acfab3fd6728a85af5"]{scale:0.9}
 <div class="pj-prose"><sc-for list="{{c.paras}}" as="o" hint-placeholder-count="0"><p>{{o.t}}</p></sc-for></div>
 <sc-if value="{{c.hasDid}}" hint-placeholder-val="{{ false }}"><ul class="pj-did"><sc-for list="{{c.did}}" as="d" hint-placeholder-count="4"><li><span class="pj-dot" style="background: {{pj.accent}}"></span><span>{{d.t}}</span></li></sc-for></ul></sc-if>
 <sc-if value="{{c.hasImg}}" hint-placeholder-val="{{ false }}"><button type="button" class="cs-img" aria-label="open {{c.cap}}" onClick="{{c.open}}"><img src="{{c.img}}" alt="" loading="lazy" style="aspect-ratio: {{c.ar}}"><span class="pj-step-text"><b>{{c.cap}}</b><span>{{c.capd}}</span></span></button></sc-if>
+<sc-if value="{{c.hasFlow}}" hint-placeholder-val="{{ false }}"><sc-for list="{{c.secs}}" as="sec" hint-placeholder-count="3"><section class="cs-sec"><h3 class="ios-sec" style="padding: 0">{{sec.h}}</h3><sc-for list="{{sec.items}}" as="it" hint-placeholder-count="2"><sc-if value="{{it.isImg}}" hint-placeholder-val="{{ true }}"><button type="button" class="cs-img" aria-label="open {{it.cap}}" onClick="{{it.open}}"><img src="{{it.img}}" alt="" loading="lazy" style="aspect-ratio: {{it.ar}}"><span class="pj-step-text"><b>{{it.cap}}</b><span>{{it.capd}}</span></span></button></sc-if><sc-if value="{{it.isVid}}" hint-placeholder-val="{{ false }}"><figure class="cs-vidwrap"><video class="{{it.cls}} pj-video" src="{{it.src}}" autoplay="{{ true }}" loop="{{ true }}" controls="{{ true }}" preload="metadata" aria-label="prototype recording, muted" style="aspect-ratio: {{it.ar}}"></video><figcaption class="pj-vcap">{{it.cap}}</figcaption></figure></sc-if></sc-for></section></sc-for></sc-if>
 <sc-if value="{{c.hasOut}}" hint-placeholder-val="{{ false }}"><aside class="pj-out"><span class="pj-out-k" style="color: {{pj.accent}}">Wrap-up</span><p>{{c.out}}</p></aside></sc-if>
 </div>
 </sc-for>
@@ -1022,7 +1025,7 @@ img[src*="e006c01d33bcb6acfab3fd6728a85af5"]{scale:0.9}
 </div>
 </template>
 <script src="/preact.js"></script>
-<script src="/runtime.js?v=0e1b5c9c"></script>
-<script src="/app.js?v=0e1b5c9c"></script>
+<script src="/runtime.js?v=4609b50b"></script>
+<script src="/app.js?v=4609b50b"></script>
 </body>
 </html>
