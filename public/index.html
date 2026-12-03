@@ -314,7 +314,12 @@ footer{position:relative;z-index:3}
 .about-me{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:20px;align-items:stretch}.about-left{display:flex;flex-direction:column;gap:8px;min-height:0}.about-left .ios-sec{padding:0 4px}.about-photo{width:100%;flex:1 1 auto;height:0;min-height:220px;object-fit:cover;object-position:50% 30%;border-radius:16px;display:block;box-shadow:0 10px 30px rgba(28,28,30,0.12)}@media (max-width:700px){.about-me{grid-template-columns:1fr}.about-left .ios-sec{padding:0 16px}.about-photo{height:auto;flex:none;aspect-ratio:1/1;max-width:320px;margin:0 auto}}
 .pj-video-tall{width:auto!important;height:min(82vh,820px);max-height:none!important;margin:0 auto}.pj-video{display:block;width:100%;max-height:640px;border-radius:16px;background:#111;box-shadow:0 10px 30px rgba(28,28,30,0.16)}
 .pj-vcap{font-size:13px;color:#6E6E73;text-align:center}
-.cs-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:48px;row-gap:28px;align-items:start}
+.cs-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:48px;row-gap:28px;align-items:stretch}
+.cs-card{flex:1;display:flex;flex-direction:column;background:#F2F2F7;border-radius:14px;overflow:hidden}
+.cs-tiles{flex:1;display:grid;gap:4px;align-content:center}
+.cs-tile{display:block;padding:0;border:0;background:#fff;cursor:zoom-in}
+.cs-tile img{display:block;width:100%;height:auto}
+.cs-tile:hover img{filter:brightness(1.03)}
 .cs-col{display:contents}
 .cs-tabs{display:none}
 .cs-cell{display:flex;flex-direction:column;gap:12px;min-width:0}
@@ -938,6 +943,7 @@ img[src*="e006c01d33bcb6acfab3fd6728a85af5"]{scale:0.9}
 <div class="pj-prose"><sc-for list="{{c.paras}}" as="o" hint-placeholder-count="0"><p>{{o.t}}</p></sc-for></div>
 <sc-if value="{{c.hasDid}}" hint-placeholder-val="{{ false }}"><ul class="pj-did"><sc-for list="{{c.did}}" as="d" hint-placeholder-count="4"><li><span class="pj-dot" style="background: {{pj.accent}}"></span><span>{{d.t}}</span></li></sc-for></ul></sc-if>
 <sc-if value="{{c.hasImg}}" hint-placeholder-val="{{ false }}"><button type="button" class="cs-img" aria-label="open {{c.cap}}" onClick="{{c.open}}"><img src="{{c.img}}" alt="" loading="lazy" style="aspect-ratio: {{c.ar}}"><span class="pj-step-text"><b>{{c.cap}}</b><span>{{c.capd}}</span></span></button></sc-if>
+<sc-if value="{{c.hasTiles}}" hint-placeholder-val="{{ false }}"><div class="cs-card" style="{{c.cardStyle}}"><div class="cs-tiles" style="grid-template-columns: repeat({{c.cols}}, minmax(0, 1fr))"><sc-for list="{{c.tiles}}" as="tl" hint-placeholder-count="1"><button type="button" class="cs-tile" aria-label="open {{c.cap}}" onClick="{{tl.open}}"><img src="{{tl.img}}" alt="" loading="lazy" style="aspect-ratio: {{tl.ar}}"></button></sc-for></div><span class="pj-step-text"><b>{{c.cap}}</b><span>{{c.capd}}</span></span></div></sc-if>
 <sc-if value="{{c.hasFlow}}" hint-placeholder-val="{{ false }}"><sc-for list="{{c.secs}}" as="sec" hint-placeholder-count="3"><section class="cs-sec"><h3 class="ios-sec" style="padding: 0">{{sec.h}}</h3><sc-for list="{{sec.items}}" as="it" hint-placeholder-count="2"><sc-if value="{{it.isImg}}" hint-placeholder-val="{{ true }}"><button type="button" class="cs-img" aria-label="open {{it.cap}}" onClick="{{it.open}}"><img src="{{it.img}}" alt="" loading="lazy" style="aspect-ratio: {{it.ar}}"><span class="pj-step-text"><b>{{it.cap}}</b><span>{{it.capd}}</span></span></button></sc-if><sc-if value="{{it.isVid}}" hint-placeholder-val="{{ false }}"><figure class="cs-vidwrap"><video class="{{it.cls}} pj-video" src="{{it.src}}" autoplay="{{ true }}" loop="{{ true }}" controls="{{ true }}" preload="metadata" aria-label="prototype recording, muted" style="aspect-ratio: {{it.ar}}"></video><figcaption class="pj-vcap">{{it.cap}}</figcaption></figure></sc-if></sc-for></section></sc-for></sc-if>
 <sc-if value="{{c.hasOut}}" hint-placeholder-val="{{ false }}"><aside class="pj-out"><span class="pj-out-k" style="color: {{pj.accent}}">Wrap-up</span><p>{{c.out}}</p></aside></sc-if>
 </div>
@@ -1029,7 +1035,7 @@ img[src*="e006c01d33bcb6acfab3fd6728a85af5"]{scale:0.9}
 </div>
 </template>
 <script src="/preact.js"></script>
-<script src="/runtime.js?v=9d953954"></script>
-<script src="/app.js?v=9d953954"></script>
+<script src="/runtime.js?v=f1df9b26"></script>
+<script src="/app.js?v=f1df9b26"></script>
 </body>
 </html>
