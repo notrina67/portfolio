@@ -334,6 +334,9 @@ footer{position:relative;z-index:3}
 .cs-img img{display:block;width:100%;height:auto;background:#fff}
 .cs-sec{display:flex;flex-direction:column;gap:14px;margin-bottom:22px}
 .cs-vid-wide{width:100%;max-width:880px}
+.cs-cell:has(> .cs-vidwrap) > .ios-sec{text-align:center}
+.cs-vid-phone + .pj-vcap{max-width:min(100%,270px)}
+.cs-vid-wide + .pj-vcap{max-width:880px}
 .cs-img:hover img{filter:brightness(1.03)}
 @media (max-width:700px){
 .cs-tabs{display:flex;align-items:center;gap:6px;position:sticky;top:0;z-index:5;padding:10px 0;background:rgba(255,255,255,0.92);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
@@ -343,7 +346,8 @@ footer{position:relative;z-index:3}
 .cs-grid{display:flex;align-items:flex-start;gap:0;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;scrollbar-width:none;margin:0 -20px}
 .cs-grid::-webkit-scrollbar{display:none}
 .cs-col{display:flex;flex-direction:column;gap:20px;flex:0 0 100%;box-sizing:border-box;padding:0 20px;scroll-snap-align:start;scroll-snap-stop:always;min-width:0}
-.cs-empty{display:none}.cs-title{font-size:26px}.cs-vid-phone{width:min(100%,240px)}}
+.cs-empty{display:none}.cs-title{font-size:26px}.cs-vid-phone{width:min(100%,240px)}
+.cs-vid-phone + .pj-vcap{max-width:min(100%,240px)}}
 .pj-proc{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
 .pj-step{display:flex;flex-direction:column;background:#F2F2F7;border-radius:14px;overflow:hidden}
 .pj-step img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
@@ -1031,7 +1035,7 @@ img[src*="e006c01d33bcb6acfab3fd6728a85af5"]{scale:0.9}
 </div>
 </template>
 <script src="/preact.js"></script>
-<script src="/runtime.js?v=f1df9b26"></script>
-<script src="/app.js?v=f1df9b26"></script>
+<script src="/runtime.js?v=15e7f9a6"></script>
+<script src="/app.js?v=15e7f9a6"></script>
 </body>
 </html>
