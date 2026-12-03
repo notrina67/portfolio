@@ -330,6 +330,9 @@ footer{position:relative;z-index:3}
 .cs-vidwrap{margin:0;display:flex;flex-direction:column;align-items:center;gap:12px;flex:1;justify-content:center;background:#1C1C1E;border-radius:18px;padding:32px 24px;box-sizing:border-box}
 .cs-vidwrap .pj-video{box-shadow:0 12px 32px rgba(0,0,0,0.45)}
 .cs-vidwrap .pj-vcap{color:#AEAEB2}
+.cs-proto{margin-top:6px;display:inline-flex;align-items:center;padding:9px 16px;border-radius:999px;background:#fff;color:#1C1C1E;font-size:14px;font-weight:600;text-decoration:none;transition:background .15s}
+.cs-proto:hover{background:#E5E5EA}
+.cs-proto:focus-visible{outline:2px solid #fff;outline-offset:3px}
 .cs-vid{max-height:none}
 .cs-vid-phone{width:min(100%,270px)}
 .cs-img{display:flex;flex-direction:column;padding:0;border:0;background:#F2F2F7;border-radius:14px;overflow:hidden;cursor:zoom-in;text-align:left;font:inherit;color:inherit}
@@ -939,7 +942,7 @@ img[src*="e006c01d33bcb6acfab3fd6728a85af5"]{scale:0.9}
 <sc-if value="{{c.hasH}}" hint-placeholder-val="{{ false }}"><h3 class="ios-sec" style="padding: 0">{{c.h}}</h3></sc-if>
 <sc-if value="{{c.hasVids}}" hint-placeholder-val="{{ false }}">
 <sc-for list="{{c.vids}}" as="v" hint-placeholder-count="1">
-<figure class="cs-vidwrap"><video class="{{v.cls}} pj-video" src="{{v.src}}" autoplay="{{ true }}" loop="{{ true }}" controls="{{ true }}" preload="auto" aria-label="{{v.cap}}, muted" style="aspect-ratio: {{v.ar}}"></video></figure>
+<figure class="cs-vidwrap"><video class="{{v.cls}} pj-video" src="{{v.src}}" autoplay="{{ true }}" loop="{{ true }}" controls="{{ true }}" preload="auto" aria-label="{{v.cap}}, muted" style="aspect-ratio: {{v.ar}}"></video><sc-if value="{{v.hasUrl}}" hint-placeholder-val="{{ false }}"><a class="cs-proto" href="{{v.url}}" target="_blank" rel="noopener">Open prototype in Figma<span aria-hidden="true"> ↗</span></a></sc-if></figure>
 </sc-for>
 </sc-if>
 <sc-if value="{{c.hasFacts}}" hint-placeholder-val="{{ false }}"><dl class="pj-facts cs-facts"><sc-for list="{{c.facts}}" as="f" hint-placeholder-count="4"><div class="pj-fact"><dt>{{f.k}}</dt><dd>{{f.v}}</dd></div></sc-for></dl></sc-if>
@@ -1038,7 +1041,7 @@ img[src*="e006c01d33bcb6acfab3fd6728a85af5"]{scale:0.9}
 </div>
 </template>
 <script src="/preact.js"></script>
-<script src="/runtime.js?v=3c0ea020"></script>
-<script src="/app.js?v=3c0ea020"></script>
+<script src="/runtime.js?v=cf7bc08b"></script>
+<script src="/app.js?v=cf7bc08b"></script>
 </body>
 </html>
