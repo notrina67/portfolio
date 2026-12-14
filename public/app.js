@@ -265,7 +265,7 @@ toggleCredits: () => this.setState({ credits: !(this.state && this.state.credits
 wCreditsOpen: !!st.wCredits, wCreditsExpanded: st.wCredits ? 'true' : 'false', wCreditsArrow: st.wCredits ? '\u25BE' : '\u25B4',
 cabCls: st.cab ? 'open' : '', cabExpanded: st.cab ? 'true' : 'false', cabTab: st.cab ? '0' : '-1', cabLabel: st.cab ? 'close the archive cabinet' : 'open the archive cabinet',
 toggleCab: (e) => { if (e && e.preventDefault) e.preventDefault(); this.setState({ cab: !(this.state && this.state.cab) }); },
-openBa: openProj('ba'),
+openBa: openProj('ba'), aboutOpen: { pon: openProj('pon'), aaa: openProj('aaa'), vsa: openProj('vsa'), samp: openProj('samp'), mar: openProj('mar'), ba: openProj('ba'), lg: openProj('lg'), ch: openProj('ch'), rhr: openProj('rhr'), d3: openProj('d3') },
 toggleWorkCredits: () => this.setState({ wCredits: !(this.state && this.state.wCredits) }),
 enter: () => {
 if (this.state && this.state.leaving) return;
